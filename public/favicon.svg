@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#22c55e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#16a34a;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Green rounded background matching TokiToki logo -->
+  <rect width="100" height="100" rx="22" ry="22" fill="url(#bgGrad)"/>
+  <!-- White inner border -->
+  <rect x="5" y="5" width="90" height="90" rx="17" ry="17" fill="none" stroke="white" stroke-width="3.5" opacity="0.9"/>
+  <!-- "Toki" top line - teal/mint colored text as letters T-T -->
+  <!-- Top T -->
+  <rect x="14" y="24" width="33" height="8" rx="4" fill="#2dd4bf"/>
+  <rect x="26" y="30" width="9" height="22" rx="4" fill="#2dd4bf"/>
+  <!-- Bottom T (shifted slightly) -->
+  <rect x="53" y="24" width="33" height="8" rx="4" fill="#2dd4bf"/>
+  <rect x="65" y="30" width="9" height="22" rx="4" fill="#2dd4bf"/>
+  <!-- "Toki" text bottom - stylized dots like the logo -->
+  <rect x="14" y="62" width="33" height="8" rx="4" fill="#2dd4bf"/>
+  <rect x="26" y="68" width="9" height="18" rx="4" fill="#2dd4bf"/>
+  <!-- circle dot on the i -->
+  <circle cx="61" cy="60" r="4.5" fill="#2dd4bf"/>
+  <rect x="57" y="66" width="9" height="20" rx="4" fill="#2dd4bf"/>
+  <rect x="53" y="62" width="33" height="8" rx="4" fill="#2dd4bf"/>
+</svg>
